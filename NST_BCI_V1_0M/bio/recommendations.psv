@@ -1,0 +1,100 @@
+001|signal|Neural firing pattern|MEA spike counts, event times, network-state labels|1D CNN; LIF-SNN|D08,D01
+002|signal|Cortical network bursts|MEA traces, burst labels, recording groups|TCN; SNN|D08,D01
+003|signal|Synaptic activity patterns|Recorded spike trains, stimulation condition labels|LSTM; SNN|D08,D01
+004|assay|Barrier permeability|Tracer concentration, TEER, measured permeability|Random forest; regression|D01,D03
+005|omics|Dopaminergic cell identity|Gene-count matrix, annotated cell types|scVI; MLP|D04,D05,D06
+006|signal|Spinal network activity|Electrode recordings, activity class labels|TCN; SNN|D08
+007|signal|Nerve conduction pattern|Waveforms, latency and conduction annotations|1D CNN; regression|D08
+008|signal|Nerve-muscle coupling|Paired electrical/mechanical traces, response labels|TCN; LSTM|D01,D08
+009|coupled|Neurovascular association|Synchronized neural activity, flow and oxygen readings|Multimodal TCN; neural ODE|D01,D08
+010|image|Tumor cell morphology|Microscopy images, cell masks or invasion labels|U-Net; CNN|D03,D14,D02
+011|image|Retinal layer or cell morphology|Retinal microscopy, layer masks, degeneration labels|U-Net; Cellpose; CNN|D11,D03
+012|image|Corneal epithelial integrity|Microscopy, wound masks, barrier annotations|U-Net; CNN|D03,D14
+013|image|RPE monolayer morphology|Pigmentation images, junction masks, expert labels|U-Net; CNN|D11,D03
+014|assay|Retinal barrier permeability|TEER, tracer flux, permeability targets|Random forest; regression|D01,D11
+015|image|Choroidal vessel structure|Vascular microscopy, vessel masks|U-Net; graph analysis|D03,D07
+016|physical|Outflow resistance|Geometry, flow, pressure and resistance measurements|PINN; regression|D01
+017|assay|Secretory response|Recorded secretion, assay conditions and targets|Random forest; regression|D01,D05
+018|signal|Hair-cell activity patterns|Recorded calcium or electrophysiology traces, activity labels|1D CNN; TCN|D12,D08
+019|signal|Vestibular response patterns|Hair-cell recordings, mechanical stimulus labels|LSTM; 1D CNN|D12,D08
+020|signal|Odor response pattern|Recorded sensor response arrays, chemical class labels|SVM; TCN|D08,D05
+021|signal|Contractile rhythm|Beat videos or motion traces, contraction annotations|1D CNN; LSTM|D01,D10
+022|signal|Conduction propagation|Electrode recordings, conduction maps and labels|TCN; graph neural network|D10,D01
+023|physical|Valve mechanics|Geometry, pressure, displacement and force measurements|PINN; regression|D01,D03
+024|physical|Arterial flow response|Geometry, shear, velocity and pressure fields|PINN; surrogate regression|D01
+025|physical|Venous flow response|Flow and pressure time series, geometry|PINN; regression|D01
+026|image|Capillary network morphology|Vascular images and vessel masks|U-Net; graph analysis|D03,D07
+027|signal|Respiratory mechanical response|Recorded strain, pressure, oxygen signals, condition labels|TCN; LSTM|D01
+028|assay|Alveolar barrier response|Permeability, TEER, gas-transfer measurements|Regression; random forest|D01,D03
+029|image|Airway epithelial inflammation|Cell images, inflammation annotations|CNN; U-Net|D03,D05
+030|signal|Ciliary beat activity|Video-derived cilia motion series, frequency annotations|TCN; regression|D03,D01
+031|assay|Hepatic metabolic response|Recorded enzyme activity, viability, concentration and assay labels|Random forest; gradient boosting|D01,D09,D15
+032|assay|Gastric epithelial response|pH, barrier measurements, assay outcomes|Regression; random forest|D01,D05
+033|assay|Gut barrier state|TEER, tracer flux, recorded microbial profiles and labels|Random forest; gradient boosting|D01,D05
+034|assay|Nutrient transfer|Recorded nutrient concentrations and transport rates|Regression; gradient boosting|D01
+035|image|Colon epithelial morphology|Microscopy, crypt and cell masks|U-Net; CNN|D03,D07
+036|assay|Duodenal transport|Concentration profiles, flux measurements|Regression; random forest|D01
+037|image|Esophageal epithelial integrity|Microscopy, epithelial masks and injury labels|U-Net; CNN|D03,D14
+038|assay|Pancreatic secretory activity|Recorded enzyme concentrations, condition labels|Regression; gradient boosting|D01,D05
+039|assay|Biliary transport|Tracer flux, bile constituent measurements|Regression; random forest|D01
+040|image|Gallbladder epithelial morphology|Microscopy, epithelial masks and labels|U-Net; CNN|D03,D07
+041|assay|Renal response|Recorded filtration biomarkers and assay endpoints|Gradient boosting; regression|D01,D09
+042|assay|Glomerular filtration|Albumin tracer passage, pressure, permeability targets|Regression; random forest|D01
+043|assay|Tubular reabsorption|Solute concentration and transport measurements|Gradient boosting; regression|D01
+044|assay|Electrolyte transport|Recorded ion concentrations and flux targets|Regression; random forest|D01
+045|physical|Concentration gradient|Geometry, solute profiles, flow boundary conditions|PINN; neural ODE|D01
+046|assay|Water transport|Osmolality, recorded water flux and assay labels|Regression; random forest|D01
+047|image|Urothelial integrity|Microscopy, cell junction masks, barrier labels|U-Net; CNN|D03,D07
+048|signal|Ureteral motion|Motion or pressure recordings, propagation labels|TCN; LSTM|D01
+049|image|Mineralization and remodeling|Microscopy, mineralized area masks|U-Net; regression|D03,D14
+050|physical|Cartilage mechanics|Recorded force, displacement and material parameters|PINN; regression|D01
+051|signal|Muscle contraction|Recorded force and electrical traces, contraction labels|1D CNN; TCN|D01,D10
+052|coupled|Joint tissue interaction|Synchronized force, motion, inflammatory assays|Multimodal regression; neural ODE|D01
+053|image|Synovial inflammation|Microscopy, inflammatory cell annotations|CNN; Cellpose|D03,D05
+054|physical|Tendon stress response|Force, strain and deformation measurements|PINN; regression|D01
+055|physical|Ligament mechanics|Mechanical test traces and geometry|PINN; regression|D01
+056|assay|Disc matrix response|Recorded matrix biomarkers, loading and assay outcomes|Gradient boosting; regression|D01,D05
+057|omics|Hematopoietic cell identity|Single-cell expression matrix, cell labels|scVI; cell classifier|D04,D06
+058|image|Immune-cell interactions|Time-lapse microscopy, cell tracks and labels|Cellpose; tracking CNN|D03,D14
+059|assay|Blood-cell retention|Recorded cell counts, flow and filtration targets|Regression; random forest|D01
+060|omics|T-cell development|Gene-count matrices, developmental cell labels|scVI; trajectory analysis|D04,D06
+061|omics|Mucosal immune cell identity|Single-cell counts, annotated immune populations|scVI; MLP|D04,D06
+062|image|Wound closure and skin barrier|Microscopy, wound masks and barrier measurements|U-Net; CNN|D03,D02
+063|image|Hair follicle morphology|Microscopy, growth measurements, follicle masks|U-Net; CNN|D03,D07
+064|assay|Sweat secretion patterns|Recorded electrolyte concentrations and secretion rate|Regression; random forest|D01,D05
+065|assay|Islet secretion response|Recorded glucose and insulin concentration series, assay outcomes|Regression; gradient boosting|D01,D05
+066|assay|Thyroid secretory response|Recorded hormone measurements and condition labels|Regression; random forest|D01,D05
+067|assay|Adrenal secretory response|Recorded hormone assays and condition labels|Regression; random forest|D01,D05
+068|signal|Pituitary secretion patterns|Recorded hormone time series, pulse annotations|TCN; LSTM|D01,D05
+069|image|Follicle morphology|Microscopy, follicle stage labels and masks|U-Net; CNN|D03,D07
+070|signal|Tubal ciliary movement|Recorded video-derived motion, cilia activity labels|TCN; regression|D03,D01
+071|omics|Endometrial cell state|Single-cell gene counts and cell-state annotations|scVI; MLP|D04,D06
+072|image|Cervical epithelial barrier|Microscopy, epithelial masks and condition labels|U-Net; CNN|D03,D07
+073|assay|Placental transport|Recorded paired tracer concentrations and flux measurements|Regression; gradient boosting|D01
+074|omics|Testicular cell state|Single-cell expression, cell type labels|scVI; MLP|D04,D06
+075|image|Prostate tissue morphology|Microscopy, gland masks and morphology labels|U-Net; CNN|D03,D07
+076|image|Dental material interface|Microscopy, material/tissue interface masks|U-Net; CNN|D03,D14
+077|assay|Dental pulp response|Recorded viability and inflammatory assay values|Random forest; regression|D01,D05
+078|image|Oral epithelial integrity|Microscopy, epithelial masks and wound labels|U-Net; CNN|D03,D14
+079|assay|Salivary secretion|Recorded saliva-related assay outputs and conditions|Regression; random forest|D01,D05
+080|omics|Adipose metabolic cell state|Gene counts, metabolic cell annotations|scVI; MLP|D04,D06
+081|coupled|Gut-brain association|Paired barrier, microbial metabolite and neural recordings|Multimodal TCN; neural ODE|D01,D08
+082|coupled|Gut-liver transport|Synchronized gut flux and hepatic metabolite profiles|PBPK; neural ODE|D01
+083|coupled|Liver-kidney clearance|Paired metabolic and renal transport series|PBPK; neural ODE|D01
+084|coupled|Heart-liver association|Paired contractility and hepatic assay recordings|Multimodal TCN; neural ODE|D01
+085|coupled|Cardiopulmonary association|Synchronized pressure, flow and oxygen recordings|Multimodal TCN; neural ODE|D01
+086|coupled|Brain-liver association|Paired neural recordings and metabolite measurements|Multimodal TCN; neural ODE|D01,D08
+087|coupled|Neurocardiac association|Paired neural and cardiac electrical recordings|Multimodal TCN; graph neural network|D01
+088|coupled|Visual pathway activity|Synchronized retinal and neural population signals|SNN; multimodal TCN|D11,D08
+089|coupled|Auditory nerve transmission|Paired hair-cell and nerve recordings|SNN; TCN|D12,D08
+090|coupled|Auditory pathway activity|Paired cochlear and central neural recordings|SNN; multimodal TCN|D12,D08
+091|coupled|Neuromuscular coupling|Synchronized neural activity and muscle force|Multimodal TCN; regression|D01
+092|coupled|Bone-marrow interaction|Paired remodeling and blood cell assay time series|Graph neural network; neural ODE|D01,D06
+093|coupled|Skin-immune interaction|Paired barrier and immune assay recordings|Multimodal TCN; regression|D01
+094|coupled|Host-microbiome response|Synchronized microbial profiles, barrier and immune assays|Multimodal network; graph neural network|D01,D05
+095|coupled|Metabolic system association|Paired recorded insulin, hepatic and adipose assay trajectories|Neural ODE; PBPK|D01
+096|coupled|Maternal-placental transfer|Paired vascular flow and placental transport measurements|PBPK; neural ODE|D01
+097|coupled|Reproductive tissue interaction|Synchronized recorded endocrine and tissue assay series|Neural ODE; multimodal regression|D01
+098|coupled|Tumor-organ interaction|Synchronized tumor imaging and organ assay recordings|Multimodal CNN; graph neural network|D01,D03
+099|coupled|ADME profile|Paired measured absorption, distribution, metabolism and excretion series|PBPK; neural ODE|D01
+100|coupled|Multi-organ system response|Synchronized organ-specific observations with mass-balance metadata|PBPK; graph neural ODE|D01
