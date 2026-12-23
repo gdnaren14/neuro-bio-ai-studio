@@ -1,0 +1,14 @@
+Board,Toolchain,Deployment route,Verification status,Official reference
+Digilent Basys 3,Vivado,Generated Verilog and board XDC / Tcl,RTL board wrapper simulation only; no synthesis or physical test,https://github.com/Digilent/digilent-xdc
+Digilent Arty A7-35T / 100T,Vivado,Generated core plus user-mapped clock switches LEDs,Porting script only; unverified,https://github.com/Digilent/digilent-xdc
+Digilent Nexys A7-50T / 100T,Vivado,Generated core plus user-mapped clock switches LEDs,Porting script only; unverified,https://github.com/Digilent/digilent-xdc
+Digilent ZedBoard,Vivado,Programmable logic port; user-mapped I/O,Porting script only; unverified,https://github.com/Digilent/digilent-xdc
+PYNQ-Z2,Vivado,Programmable logic port; board-specific constraints required,Porting script only; no AXI overlay,https://www.pynq.io/
+Terasic DE10-Nano,Quartus Prime,Portable HDL core; create project and QSF for board,Planned board adaptation; unverified,https://www.terasic.com.tw/
+Lattice iCE40 / ECP5,Yosys / nextpnr,Portable HDL subject to fit and ROM mapping,Planned; no port or synthesis,https://github.com/YosysHQ/nextpnr
+Arduino Uno R3,Arduino IDE / CLI,Portable integer sketch with AVR PROGMEM and SRAM guard,Host C++ verified; AVR compile and board unverified,https://docs.arduino.cc/hardware/uno-rev3/
+Arduino Uno R4 / Nano 33 BLE,Arduino IDE / CLI,Portable integer sketch; choose correct board core,Host C++ verified; target unverified,https://docs.arduino.cc/
+ESP32-S3,Arduino IDE / ESP32 Arduino core,Portable integer sketch; no Wi-Fi or live sensing required,Host C++ verified; ESP32 compile and board unverified,https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html
+NVIDIA Jetson Orin Nano,NVIDIA JetPack / Linux g++,Portable C++ CPU executable; inherited ONNX available separately,Host x86 C++ verified; ARM / GPU unverified,https://developer.nvidia.com/embedded/jetpack
+NVIDIA Jetson Orin NX,NVIDIA JetPack / Linux g++,Portable C++ CPU executable; inherited ONNX available separately,Host x86 C++ verified; ARM / GPU unverified,https://developer.nvidia.com/embedded/jetpack
+NVIDIA Jetson AGX Orin,NVIDIA JetPack / Linux g++,Portable C++ CPU executable; inherited ONNX available separately,Host x86 C++ verified; ARM / GPU unverified,https://developer.nvidia.com/embedded/jetpack
